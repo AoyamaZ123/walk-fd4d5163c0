@@ -2,7 +2,7 @@
 // Each issue can use a different shell at the same stable address.
 // Only promote a shell to the offline slot after the user has saved its files.
 const ref=new URL('./',self.registration.scope),index=new URL('index.html',ref)
-const digest='46b5ed2257fc73fdd17fe36514e317759ed39980bb42ef6bbcb4ad5b399ae46a',issue='391323be452de58f3cffd1d7bc89509d'
+const digest='bce0eb57a0703aff2ebef9a022de6922528bbe421ff676265b83f0223900dea3',issue='d4784ab7f3b8c7fa626aa414def684ab'
 const cacheName='ivory-reader-'+digest.slice(0,20),pinned='ivory-pinned-shell-v2'
 const idOf=async r=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await r.clone().arrayBuffer())),x=>x.toString(16).padStart(2,'0')).join('')
 async function online(){
